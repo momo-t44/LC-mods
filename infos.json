@@ -1,0 +1,8 @@
+{
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "server": "91.197.6.65:22603",
+  "clean": ["mods"],
+  "dossiers": ["mods", "config", "resourcepacks", "shaderpacks"],
+  "news": "Bienvenue sur ShinobiCraft !\n\n- Nouveau launcher : les mods se mettent à jour tout seuls.\n- Entre ton pseudo et clique sur JOUER.\n\nBon jeu, shinobi !"
+}
