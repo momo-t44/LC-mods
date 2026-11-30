@@ -2,7 +2,7 @@
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "server": "91.197.6.65:22603",
-  "news": "Bienvenue sur ShinobiCraft !\n\n- Nouveau launcher : les mods se mettent à jour tout seuls.\n- Entre ton pseudo et clique sur JOUER.\n\nBon jeu, shinobi !",
+  "news": "Bienvenue sur ShinobiCraft !\n\n- Entre ton pseudo et clique sur JOUER.\n\nBon jeu, shinobi !",
   "clean": [
     "mods"
   ],
@@ -20,10 +20,10 @@
       "size": 6525367
     },
     {
-      "path": "mods/shinobicraft-neoforge-1.21.1-1.0.0_74.jar",
-      "url": "mods/shinobicraft-neoforge-1.21.1-1.0.0_74.jar",
-      "sha1": "dc6e5c627645785c065df261e9b6571034c9187b",
-      "size": 17165954
+      "path": "mods/shinobicraft-neoforge-1.21.1-1.0.0_76.jar",
+      "url": "mods/shinobicraft-neoforge-1.21.1-1.0.0_76.jar",
+      "sha1": "c2431d846b47e59911ea615a31ba4a68f5881860",
+      "size": 17807912
     },
     {
       "path": "mods/voicechat-neoforge-1.21.1-2.6.21.jar",
