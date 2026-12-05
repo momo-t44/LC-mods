@@ -20,10 +20,16 @@
       "size": 6525367
     },
     {
-      "path": "mods/shinobicraft-neoforge-1_21_1-1.jar",
-      "url": "mods/shinobicraft-neoforge-1_21_1-1.jar",
-      "sha1": "bad9a4b3ed9de62dbedbf1f9b8cb759ce7d945d2",
-      "size": 18801525
+      "path": "mods/shinobicraft-neoforge-1_21_1.jar",
+      "url": "mods/shinobicraft-neoforge-1_21_1.jar",
+      "sha1": "01f19ba59bed8c23330d523022da080c4039858f",
+      "size": 18990106
+    },
+    {
+      "path": "mods/varied-commodities-restored-neoforge-1.21.1.20261017.jar",
+      "url": "mods/varied-commodities-restored-neoforge-1.21.1.20261017.jar",
+      "sha1": "64c3fa5c451f32825e6163143d5ba35d9751aea9",
+      "size": 2010457
     },
     {
       "path": "mods/voicechat-neoforge-1.21.1-2.6.21.jar",
