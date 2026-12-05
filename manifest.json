@@ -20,10 +20,22 @@
       "size": 6525367
     },
     {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+      "size": 2540723
+    },
+    {
       "path": "mods/shinobicraft-neoforge-1_21_1.jar",
       "url": "mods/shinobicraft-neoforge-1_21_1.jar",
-      "sha1": "5484f3e2f8f38e270be8b73d9dc5c926dd1dfeda",
-      "size": 21542295
+      "sha1": "efa5683e19d03e0a71c87f7a7ec5c864a1f976c2",
+      "size": 21564195
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar",
+      "url": "mods/sodium-neoforge-0.8.14-beta.3%2Bmc1.21.1.jar",
+      "sha1": "cce5253d0b43c20ea8bf2c5285afe71e56c3cddb",
+      "size": 1298413
     },
     {
       "path": "mods/varied-commodities-restored-neoforge-1.21.1.20261017.jar",
