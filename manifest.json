@@ -26,16 +26,10 @@
       "size": 2540723
     },
     {
-      "path": "mods/shinobicraft-neoforge-1_21_1-1.4.59.jar",
-      "url": "mods/shinobicraft-neoforge-1_21_1-1.4.59.jar",
-      "sha1": "0216fca06fd1e9397d3a06d1ab4cf2109e301da1",
-      "size": 16141690
-    },
-    {
       "path": "mods/shinobicraft-neoforge-1_21_1.jar",
       "url": "mods/shinobicraft-neoforge-1_21_1.jar",
-      "sha1": "3001fb25d05142b3c35cccf5d6d52e662e303d66",
-      "size": 1378685
+      "sha1": "0216fca06fd1e9397d3a06d1ab4cf2109e301da1",
+      "size": 16141690
     },
     {
       "path": "mods/sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar",
