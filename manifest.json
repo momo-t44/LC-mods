@@ -48,6 +48,12 @@
       "url": "mods/voicechat-neoforge-1.21.1-2.6.21.jar",
       "sha1": "f72eff26b1156fdce12ef18c5792c48a54340142",
       "size": 4913870
+    },
+    {
+      "path": "mods/xaeroworldmap-neoforge-1.21.1-1.40.6.jar",
+      "url": "mods/xaeroworldmap-neoforge-1.21.1-1.40.6.jar",
+      "sha1": "3001fb25d05142b3c35cccf5d6d52e662e303d66",
+      "size": 1378685
     }
   ]
 }
