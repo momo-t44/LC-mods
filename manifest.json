@@ -10,7 +10,7 @@
     "mods/axiom-*.jar",
     "mods/connector-*.jar",
     "mods/forgified-fabric-api-*.jar",
-    "mods/flashback*.jar",
+    "mods/flashback-*.jar",
     "mods/.connector/**"
   ],
   "files": [
