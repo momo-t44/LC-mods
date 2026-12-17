@@ -10,6 +10,7 @@
     "mods/axiom-*.jar",
     "mods/connector-*.jar",
     "mods/forgified-fabric-api-*.jar",
+    "mods/flashback*.jar",
     "mods/.connector/**"
   ],
   "files": [
@@ -34,8 +35,8 @@
     {
       "path": "mods/shinobicraft-neoforge-1.21.1-client.jar",
       "url": "mods/shinobicraft-neoforge-1.21.1-client.jar",
-      "sha1": "da3f17753aeaf7dfa5ac24a35ff48c1b0d547a1f",
-      "size": 15470189
+      "sha1": "9c74ac251b9249f8cb1373db82a631e7dc5b61e3",
+      "size": 15493562
     },
     {
       "path": "mods/sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar",
