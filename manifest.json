@@ -8,6 +8,12 @@
   ],
   "files": [
     {
+      "path": "mods/Axiom-6.2.1-for-MC1.21.1.jar",
+      "url": "mods/Axiom-6.2.1-for-MC1.21.1.jar",
+      "sha1": "589e7d5d030f791712dca588ac1a7bf00e8700e3",
+      "size": 46494047
+    },
+    {
       "path": "mods/CustomNPCs-Unofficial-NeoForge-1.21.1.20241226.jar",
       "url": "mods/CustomNPCs-Unofficial-NeoForge-1.21.1.20241226.jar",
       "sha1": "ceb71fa18b61b01f9e17cb4f26dff6da608e5450",
@@ -18,6 +24,18 @@
       "url": "mods/armourersworkshop-forge-1.21.1-3.4.0-beta.3.jar",
       "sha1": "f057489efd348a1e4377f817fd4721848165af3f",
       "size": 5983160
+    },
+    {
+      "path": "mods/connector-2.0.0-beta.17+1.21.1-full.jar",
+      "url": "mods/connector-2.0.0-beta.17%2B1.21.1-full.jar",
+      "sha1": "15e652d3628b1bcb644b93576fcab154496f770a",
+      "size": 4573244
+    },
+    {
+      "path": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+      "url": "mods/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
+      "sha1": "a6f0e7b7c277fab7174bca4943fba7bdf3f74ed7",
+      "size": 5613208
     },
     {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
