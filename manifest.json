@@ -33,10 +33,16 @@
       "size": 2540723
     },
     {
+      "path": "mods/mcef-neoforge-2.1.6-1.21.1.jar",
+      "url": "mods/mcef-neoforge-2.1.6-1.21.1.jar",
+      "sha1": "efc74c3bf0784f2c75004440bb1ea4ed15e2385c",
+      "size": 215373
+    },
+    {
       "path": "mods/shinobicraft-neoforge-1.21.1-client.jar",
       "url": "mods/shinobicraft-neoforge-1.21.1-client.jar",
-      "sha1": "9c74ac251b9249f8cb1373db82a631e7dc5b61e3",
-      "size": 15493562
+      "sha1": "196243e07a5577b68ebe6c72b132be032b064961",
+      "size": 15509492
     },
     {
       "path": "mods/sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar",
