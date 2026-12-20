@@ -1,0 +1,72 @@
+{
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "server": "91.197.6.65:22603",
+  "news": "Bienvenue sur ShinobiCraft !\n\n- Entre ton pseudo et clique sur JOUER.\n\nBon jeu, shinobi !",
+  "clean": [
+    "mods"
+  ],
+  "garder": [
+    "mods/axiom-*.jar",
+    "mods/connector-*.jar",
+    "mods/forgified-fabric-api-*.jar",
+    "mods/flashback-*.jar",
+    "mods/.connector/**"
+  ],
+  "files": [
+    {
+      "path": "mods/CustomNPCs-Unofficial-NeoForge-1.21.1.20241226.jar",
+      "url": "mods/CustomNPCs-Unofficial-NeoForge-1.21.1.20241226.jar",
+      "sha1": "ceb71fa18b61b01f9e17cb4f26dff6da608e5450",
+      "size": 14337725
+    },
+    {
+      "path": "mods/armourersworkshop-forge-1.21.1-3.4.0-beta.3.jar",
+      "url": "mods/armourersworkshop-forge-1.21.1-3.4.0-beta.3.jar",
+      "sha1": "f057489efd348a1e4377f817fd4721848165af3f",
+      "size": 5983160
+    },
+    {
+      "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+      "size": 2540723
+    },
+    {
+      "path": "mods/mcef-neoforge-2.1.6-1.21.1.jar",
+      "url": "mods/mcef-neoforge-2.1.6-1.21.1.jar",
+      "sha1": "efc74c3bf0784f2c75004440bb1ea4ed15e2385c",
+      "size": 215373
+    },
+    {
+      "path": "mods/shinobicraft-neoforge-1.21.1-client.jar",
+      "url": "mods/shinobicraft-neoforge-1.21.1-client.jar",
+      "sha1": "e7a9c24f4209c7dd48874bf68430697863037eb2",
+      "size": 15589351
+    },
+    {
+      "path": "mods/sodium-neoforge-0.8.14-beta.3+mc1.21.1.jar",
+      "url": "mods/sodium-neoforge-0.8.14-beta.3%2Bmc1.21.1.jar",
+      "sha1": "cce5253d0b43c20ea8bf2c5285afe71e56c3cddb",
+      "size": 1298413
+    },
+    {
+      "path": "mods/varied-commodities-restored-neoforge-1.21.1.20261017.jar",
+      "url": "mods/varied-commodities-restored-neoforge-1.21.1.20261017.jar",
+      "sha1": "64c3fa5c451f32825e6163143d5ba35d9751aea9",
+      "size": 2010457
+    },
+    {
+      "path": "mods/voicechat-neoforge-1.21.1-2.6.21.jar",
+      "url": "mods/voicechat-neoforge-1.21.1-2.6.21.jar",
+      "sha1": "f72eff26b1156fdce12ef18c5792c48a54340142",
+      "size": 4913870
+    },
+    {
+      "path": "mods/xaeroworldmap-neoforge-1.21.1-1.40.6.jar",
+      "url": "mods/xaeroworldmap-neoforge-1.21.1-1.40.6.jar",
+      "sha1": "3001fb25d05142b3c35cccf5d6d52e662e303d66",
+      "size": 1378685
+    }
+  ]
+}
